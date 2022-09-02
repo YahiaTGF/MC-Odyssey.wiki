@@ -40,8 +40,7 @@ Finished one would most likely be:
 13. Launch the server once more (But remember to set the server's properties, more on this below, don't skip it!) 
 
 ### Client-side Mods
-```ambientenvironment,ambientsounds,betteradvancements,blockdrops,controlling,craftpresence,ctgui,ctm,custombackgrounds,customloadingscreen,custommainmenu, client tweaks, defaultoptions,enchdesc,fpsreducer,jeivillagers,jetif,JustEnoughHarvestcraft,justenoughpetroleum,lootcapacitortooltips,modnametooltip,moreoverlays,mousetweaks,moresoundconfigs,nonvflash,overpoweredarmorbar,resourceloader,tc6aspects4jei,texfix,thaumicjei,tips,toastcontrol,toughnessbar ,reauth ```
-
+```ambientenvironment,ambientsounds,betteradvancements,blockdrops,controlling,craftpresence,custombackgrounds,customloadingscreen,custommainmenu, clienttweaks,enchdesc,defaultoptions,fpsreducer,jeivillagers,jetif,JustEnoughHarvestcraft,justenoughpetroleum,lootcapacitortooltips,modnametooltip,moreoverlays,mousetweaks,moresoundconfigs,nonvflash,overpoweredarmorbar,resourceloader,tc6aspects4jei,texfix,thaumicjei,tips,toastcontrol,toughnessbar ,reauth ```
 ### Server.properties
 
 
